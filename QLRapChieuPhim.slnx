@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="QLRapChieuPhim.BUS/QLRapChieuPhim.BLL.csproj" Id="41e6487c-cad2-473d-ba35-84d5c2ee38b3" />
+  <Project Path="QLRapChieuPhim.DAL/QLRapChieuPhim.DAL.csproj" Id="5d067e2b-d1e1-4f29-b77f-8c8103bb0146" />
+  <Project Path="QLRapChieuPhim/QLRapChieuPhim.csproj" Id="e99a38d5-f233-490c-b857-64c69f279e81" />
+</Solution>

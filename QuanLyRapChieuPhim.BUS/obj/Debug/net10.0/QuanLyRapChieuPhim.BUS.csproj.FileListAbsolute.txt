@@ -1,0 +1,11 @@
+D:\ltnc\windownForm\QLRapChieuPhim\QuanLyRapChieuPhim.BUS\bin\Debug\net10.0\QuanLyRapChieuPhim.BUS.deps.json
+D:\ltnc\windownForm\QLRapChieuPhim\QuanLyRapChieuPhim.BUS\bin\Debug\net10.0\QuanLyRapChieuPhim.BUS.dll
+D:\ltnc\windownForm\QLRapChieuPhim\QuanLyRapChieuPhim.BUS\bin\Debug\net10.0\QuanLyRapChieuPhim.BUS.pdb
+D:\ltnc\windownForm\QLRapChieuPhim\QuanLyRapChieuPhim.BUS\obj\Debug\net10.0\QuanLyRapChieuPhim.BUS.GeneratedMSBuildEditorConfig.editorconfig
+D:\ltnc\windownForm\QLRapChieuPhim\QuanLyRapChieuPhim.BUS\obj\Debug\net10.0\QuanLyRapChieuPhim.BUS.AssemblyInfoInputs.cache
+D:\ltnc\windownForm\QLRapChieuPhim\QuanLyRapChieuPhim.BUS\obj\Debug\net10.0\QuanLyRapChieuPhim.BUS.AssemblyInfo.cs
+D:\ltnc\windownForm\QLRapChieuPhim\QuanLyRapChieuPhim.BUS\obj\Debug\net10.0\QuanLyRapChieuPhim.BUS.csproj.CoreCompileInputs.cache
+D:\ltnc\windownForm\QLRapChieuPhim\QuanLyRapChieuPhim.BUS\obj\Debug\net10.0\QuanLyRapChieuPhim.BUS.dll
+D:\ltnc\windownForm\QLRapChieuPhim\QuanLyRapChieuPhim.BUS\obj\Debug\net10.0\refint\QuanLyRapChieuPhim.BUS.dll
+D:\ltnc\windownForm\QLRapChieuPhim\QuanLyRapChieuPhim.BUS\obj\Debug\net10.0\QuanLyRapChieuPhim.BUS.pdb
+D:\ltnc\windownForm\QLRapChieuPhim\QuanLyRapChieuPhim.BUS\obj\Debug\net10.0\ref\QuanLyRapChieuPhim.BUS.dll

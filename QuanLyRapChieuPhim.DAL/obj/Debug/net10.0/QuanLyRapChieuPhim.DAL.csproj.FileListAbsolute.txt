@@ -1,0 +1,15 @@
+D:\ltnc\windownForm\QLRapChieuPhim\QuanLyRapChieuPhim.DAL\bin\Debug\net10.0\QuanLyRapChieuPhim.DAL.deps.json
+D:\ltnc\windownForm\QLRapChieuPhim\QuanLyRapChieuPhim.DAL\bin\Debug\net10.0\QuanLyRapChieuPhim.DAL.runtimeconfig.json
+D:\ltnc\windownForm\QLRapChieuPhim\QuanLyRapChieuPhim.DAL\bin\Debug\net10.0\QuanLyRapChieuPhim.DAL.dll
+D:\ltnc\windownForm\QLRapChieuPhim\QuanLyRapChieuPhim.DAL\bin\Debug\net10.0\QuanLyRapChieuPhim.DAL.pdb
+D:\ltnc\windownForm\QLRapChieuPhim\QuanLyRapChieuPhim.DAL\obj\Debug\net10.0\QuanLyRapChieuPhim.DAL.csproj.AssemblyReference.cache
+D:\ltnc\windownForm\QLRapChieuPhim\QuanLyRapChieuPhim.DAL\obj\Debug\net10.0\QuanLyRapChieuPhim.DAL.GeneratedMSBuildEditorConfig.editorconfig
+D:\ltnc\windownForm\QLRapChieuPhim\QuanLyRapChieuPhim.DAL\obj\Debug\net10.0\QuanLyRapChieuPhim.DAL.AssemblyInfoInputs.cache
+D:\ltnc\windownForm\QLRapChieuPhim\QuanLyRapChieuPhim.DAL\obj\Debug\net10.0\QuanLyRapChieuPhim.DAL.AssemblyInfo.cs
+D:\ltnc\windownForm\QLRapChieuPhim\QuanLyRapChieuPhim.DAL\obj\Debug\net10.0\QuanLyRapChieuPhim.DAL.csproj.CoreCompileInputs.cache
+D:\ltnc\windownForm\QLRapChieuPhim\QuanLyRapChieuPhim.DAL\obj\Debug\net10.0\QuanLyRapChieuPhim.DAL.dll
+D:\ltnc\windownForm\QLRapChieuPhim\QuanLyRapChieuPhim.DAL\obj\Debug\net10.0\refint\QuanLyRapChieuPhim.DAL.dll
+D:\ltnc\windownForm\QLRapChieuPhim\QuanLyRapChieuPhim.DAL\obj\Debug\net10.0\QuanLyRapChieuPhim.DAL.pdb
+D:\ltnc\windownForm\QLRapChieuPhim\QuanLyRapChieuPhim.DAL\obj\Debug\net10.0\QuanLyRapChieuPhim.DAL.genruntimeconfig.cache
+D:\ltnc\windownForm\QLRapChieuPhim\QuanLyRapChieuPhim.DAL\obj\Debug\net10.0\ref\QuanLyRapChieuPhim.DAL.dll
+D:\ltnc\windownForm\QLRapChieuPhim\QuanLyRapChieuPhim.DAL\bin\Debug\net10.0\QuanLyRapChieuPhim.DAL.dll.config

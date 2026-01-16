@@ -1,0 +1,6 @@
+D:\ltnc\windownForm\QLRapChieuPhim\QLRapChieuPhim.BUS\bin\Debug\QLRapChieuPhim.BUS.dll
+D:\ltnc\windownForm\QLRapChieuPhim\QLRapChieuPhim.BUS\bin\Debug\QLRapChieuPhim.BUS.pdb
+D:\ltnc\windownForm\QLRapChieuPhim\QLRapChieuPhim.BUS\obj\Debug\QLRapChieuPhim.BUS.csproj.AssemblyReference.cache
+D:\ltnc\windownForm\QLRapChieuPhim\QLRapChieuPhim.BUS\obj\Debug\QLRapChieuPhim.BUS.csproj.CoreCompileInputs.cache
+D:\ltnc\windownForm\QLRapChieuPhim\QLRapChieuPhim.BUS\obj\Debug\QLRapChieuPhim.BUS.dll
+D:\ltnc\windownForm\QLRapChieuPhim\QLRapChieuPhim.BUS\obj\Debug\QLRapChieuPhim.BUS.pdb
